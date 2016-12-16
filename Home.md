@@ -7,6 +7,6 @@ It can easily be installed with `npm` or `yarn`.
 
 ```bash
 $ npm i --save node-flydrive
-// or
+# or
 $ yarn add node-flydrive
 ```
