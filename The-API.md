@@ -3,7 +3,7 @@
 Check if a file exists
 
 ```javascript
-yield storage.exists('path/to/file.txt'
+yield storage.exists('path/to/file.txt')
 ```
 
 Read Files
