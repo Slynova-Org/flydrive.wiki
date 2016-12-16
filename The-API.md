@@ -20,7 +20,7 @@ yield storage.put('path/to/file.txt', 'content')
 
 Append Files
 
-```javasript
+```javascript
 yield storage.append('path/to/file.txt', 'content')
 ```
 
