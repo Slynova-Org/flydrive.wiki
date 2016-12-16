@@ -18,6 +18,18 @@ Write Files
 yield storage.put('path/to/file.txt', 'content')
 ```
 
+Append Files
+
+```javasript
+yield storage.append('path/to/file.txt', 'content')
+```
+
+Prepend Files
+
+```javascript
+yield storage.prepend('path/to/file.txt', 'content')
+```
+
 Delete Files
 
 ```javascript
