@@ -11,6 +11,8 @@ const Storage = require('node-flydrive/Storage')
 const StorageManager = require('node-flydrive')
 const MyAwesomeDriver = require('./myCustomDriver')
 
+const storage = new StorageManager(config)
+
 storage.extend('myDriver', config => {
   return new Storage(
     new MyAwesomeDriver(config)
