@@ -1,0 +1,18 @@
+# Register a custom driver
+
+You may want to register your own driver or overwrite one.
+
+You are able to do that by calling the `extend` method on the `StorageManager` class.
+
+
+```javascript
+const Storage = require('node-flydrive/Storage')
+const StorageManager = require('node-flydrive')
+const MyAwesomeDriver = require('./myCustomDriver')
+
+storage.extend('myDriver', config => {
+  return new Storage(
+    new MyAwesomeDriver(config)
+  )
+})
+```
