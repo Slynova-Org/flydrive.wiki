@@ -16,3 +16,19 @@ storage.extend('myDriver', config => {
   )
 })
 ```
+
+Then you can use it as a driver name in the configuration.
+
+
+```javascript
+'disks': {
+
+  'local': {
+    'driver': 'myDriver',
+    'root': process.cwd()
+  }
+
+  // ...
+
+}
+```
