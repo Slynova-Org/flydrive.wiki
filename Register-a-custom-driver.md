@@ -26,7 +26,7 @@ Then you can use it as a driver name in the configuration.
   'local': {
     'driver': 'myDriver',
     'root': process.cwd()
-  }
+  },
 
   // ...
 
