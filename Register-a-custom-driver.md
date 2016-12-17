@@ -4,6 +4,7 @@ You may want to register your own driver or overwrite one.
 
 You are able to do that by calling the `extend` method on the `StorageManager` class.
 
+**NOTE:** Your driver should follow the API of [https://github.com/Slynova-Org/node-flydrive/blob/master/src/Storage.js](the Storage class).
 
 ```javascript
 const Storage = require('node-flydrive/Storage')
