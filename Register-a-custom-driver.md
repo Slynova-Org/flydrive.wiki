@@ -24,6 +24,7 @@ Then you can use it as a driver name in the configuration.
 
 
 ```javascript
+// config.js
 'disks': {
 
   'local': {
