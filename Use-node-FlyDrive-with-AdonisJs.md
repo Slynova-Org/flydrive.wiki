@@ -32,7 +32,7 @@ const FlyDrive = use('Slynova/FlyDrive')
 class MyController {
 
   * index (request, response) {
-    const file = FlyDrive.get('ToDownloadFile.pdf')
+    const file = yield FlyDrive.get('ToDownloadFile.pdf')
   }
 
 }
