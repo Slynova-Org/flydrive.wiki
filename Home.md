@@ -18,3 +18,7 @@ This class is a facade for the package and should be instantiated with a [config
 const StorageManager = require('node-flydrive')
 const storage = new StorageManager(config)
 ```
+
+## Framework Integration
+
+*AdonisJS*: https://github.com/Slynova-Org/node-flydrive/wiki/How-to-use-it-with-AdonisJs
