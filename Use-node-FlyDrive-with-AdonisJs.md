@@ -21,3 +21,19 @@ class FlyDriveProvider extends ServiceProvider {
 ```
 
 Then you must have a configuration file. You need to copy paste the [configuration's stub](https://github.com/Slynova-Org/node-flydrive/blob/master/tests/stubs/config.js) and paste it in `config/storage.js`.
+
+Then you will be able to use this package by requiring `Slynova/FlyDrive` in your code.
+
+```javascript
+'use strict'
+
+const FlyDrive = use('Slynova/FlyDrive')
+
+class MyController {
+
+  * index (request, response) {
+    const file = FlyDrive.get('ToDownloadFile.pdf')
+  }
+
+}
+```
