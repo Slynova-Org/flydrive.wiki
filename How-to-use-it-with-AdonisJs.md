@@ -1,6 +1,6 @@
 AdonisJs is one of the best framework in Node.js at this time. Practical, Reliable and Productive.
 
-You may want to use this package with AdonisJs. To do it, you will need to create a provider.
+You may want to use this package with AdonisJs. To do it, you will need to create a provider and then register it in `bootstrap/app.js`.
 
 ```javascript
 'use strict'
