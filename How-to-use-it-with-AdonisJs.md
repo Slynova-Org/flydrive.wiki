@@ -5,8 +5,8 @@ You may want to use this package with AdonisJs. To do it, you will need to creat
 ```javascript
 'use strict'
 
-const FlyDrive = require('node-flydrive')
-const ServiceProvider = require('adonis-fold').ServiceProvider
+const FlyDrive = require('@slynova/flydrive')
+const { ServiceProvider } = require('@adonisjs/fold')
 
 class FlyDriveProvider extends ServiceProvider {
 
