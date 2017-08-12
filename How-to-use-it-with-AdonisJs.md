@@ -1,6 +1,6 @@
 AdonisJs is one of the best framework in Node.js at this time. Practical, Reliable and Productive.
 
-You may want to use this package with AdonisJs. To do it, you will need to create a provider and then register it in `bootstrap/app.js`.
+You may want to use this package with AdonisJs. To do it, you will need to create a provider and then register it in `start/app.js`.
 
 ```javascript
 'use strict'
@@ -31,8 +31,8 @@ const FlyDrive = use('Slynova/FlyDrive')
 
 class MyController {
 
-  * index (request, response) {
-    const file = yield FlyDrive.get('ToDownloadFile.pdf')
+  async index () {
+    const file = await FlyDrive.get('ToDownloadFile.pdf')
   }
 
 }
