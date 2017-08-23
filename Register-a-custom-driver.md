@@ -7,7 +7,7 @@ You are able to do that by calling the `extend` method on the `StorageManager` c
 > **NOTE:** Your driver should follow the API of [the Storage class](https://github.com/Slynova-Org/node-flydrive/blob/master/src/Storage.js).
 
 ```javascript
-const Storage = require('node-flydrive/Storage')
+const Storage = require('@slynova/flydrive/Storage')
 const StorageManager = require('node-flydrive')
 const MyAwesomeDriver = require('./myCustomDriver')
 
