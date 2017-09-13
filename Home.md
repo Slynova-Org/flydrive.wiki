@@ -21,4 +21,4 @@ const storage = new StorageManager(config)
 
 ## Framework Integration
 
-* [AdonisJs](https://github.com/Slynova-Org/node-flydrive/wiki/How-to-use-it-with-AdonisJs)
+* [AdonisJs Drive](https://github.com/adonisjs/adonis-drive)
